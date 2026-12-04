@@ -7,4 +7,14 @@ The site loads official artwork from `https://assets.tryhackme.com/img/badges/<i
 
 mac-sleuth, filesystem-sleuth, memory-sleuth, linux-sleuth, windows-sleuth, malbuster, flow-hunter, apt-x-hunter, m365-sentry, domain-guardian, tooling-specialist, soc-level-up, league-locked-legend, study-group, best-friends-forever, trytrailme, alpha, beta, monthly-hacker, 1750-day-streak, 2000-day-streak
 
+```mermaid
+flowchart LR
+    IMG["img field<br/>in data/badges.js"] --> CDN{"TryHackMe CDN image<br/>loads?"}
+    CDN -->|"Yes"| SHOW["Official artwork"]
+    CDN -->|"No"| LOCAL{"assets/badges/slug.png<br/>loads?"}
+    LOCAL -->|"Yes"| SHOWL["Local image"]
+    LOCAL -->|"No"| INIT["Badge initials"]
+    IMG -.->|"no known CDN file"| INIT
+```
+
 Artwork belongs to TryHackMe; remove on request.
