@@ -7,6 +7,18 @@ Les contributions arrivent sous forme d'**issues et de commentaires**. Les pull 
 réservées aux collaborateurs : le mainteneur applique chaque changement à `data/badges.js`
 après l'avoir vérifié, pour que rien de l'extérieur n'atteigne le site sans relecture.
 
+```mermaid
+flowchart TD
+    C["Badge faux, manquant ou à vérifier"] --> I["Issue avec le modèle Fix a badge<br/>ou commentaire sur son issue"]
+    C -.->|"facultatif"| F["Fork et modification de data/badges.js"]
+    F --> V["scripts/safe_data.py<br/>scripts/test_safe_data.py"]
+    V --> B["scripts/build.py"]
+    B -->|"coller le résultat"| I
+    I --> M["Le mainteneur vérifie la preuve"]
+    M --> D["Le mainteneur applique le changement<br/>à data/badges.js"]
+    D --> S["Site"]
+```
+
 ## Signaler un badge faux ou manquant
 Ouvrez une issue avec le modèle **Fix a badge**. Indiquez le nom du badge exactement comme TryHackMe l'affiche et l'URL de la room qui l'a attribué. La meilleure preuve est votre propre entrée à `https://tryhackme.com/api/v2/public-profile/badges?username=<you>&limit=100` (elle montre le slug, le titre, la description, l'image et la date), à côté de la room que vous avez terminée juste avant.
 

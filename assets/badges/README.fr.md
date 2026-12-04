@@ -7,4 +7,14 @@ Le site charge les illustrations officielles depuis `https://assets.tryhackme.co
 
 mac-sleuth, filesystem-sleuth, memory-sleuth, linux-sleuth, windows-sleuth, malbuster, flow-hunter, apt-x-hunter, m365-sentry, domain-guardian, tooling-specialist, soc-level-up, league-locked-legend, study-group, best-friends-forever, trytrailme, alpha, beta, monthly-hacker, 1750-day-streak, 2000-day-streak
 
+```mermaid
+flowchart LR
+    IMG["Champ img<br/>de data/badges.js"] --> CDN{"L'image du CDN TryHackMe<br/>se charge ?"}
+    CDN -->|"Oui"| SHOW["Illustration officielle"]
+    CDN -->|"Non"| LOCAL{"assets/badges/slug.png<br/>se charge ?"}
+    LOCAL -->|"Oui"| SHOWL["Image locale"]
+    LOCAL -->|"Non"| INIT["Initiales du badge"]
+    IMG -.->|"aucun fichier CDN connu"| INIT
+```
+
 Les illustrations appartiennent à TryHackMe ; elles seront retirées sur demande.

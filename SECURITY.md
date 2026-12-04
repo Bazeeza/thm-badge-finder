@@ -51,6 +51,17 @@ Include the steps to reproduce and what an attacker would gain. You will get an
 answer within 7 days. Valid reports are credited in the changelog if you want.
 There is no bug bounty.
 
+```mermaid
+flowchart LR
+    V["Vulnerability found"] -.->|"never"| PUB["Public issue"]
+    V --> ADV["Private security advisory<br/>on GitHub"]
+    V --> MAIL["Email"]
+    ADV --> REP["Steps to reproduce<br/>and attacker gain"]
+    MAIL --> REP
+    REP --> ANS["Answer within 7 days"]
+    ANS --> CRED["Valid report credited<br/>in the changelog if wanted"]
+```
+
 ## Rules for testing
 
 Welcome:

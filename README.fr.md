@@ -47,6 +47,15 @@ Ce projet est la table de correspondance que TryHackMe ne fournit pas : un site 
 | **Statut** | En ligne, maintenu avec la communauté. v2 (octobre 2026) : catalogue complet, descriptions et illustrations officielles. 14 badges marqués *needs verification* (à vérifier) attendent la confirmation d'une personne qui les possède. |
 | **Licence** | MIT pour le code et les données. Les illustrations des badges restent la propriété de TryHackMe. |
 
+> [!NOTE]
+> **Points clés**
+>
+> - Un site statique sans serveur applicatif : il relie les 138 badges TryHackMe à la room, au module, au parcours ou à la fonction qui les attribue.
+> - Chaque badge vit dans un seul fichier, `data/badges.js` ; `scripts/build.py` en régénère `BADGES.md`, `sitemap.xml` et le tableau des badges du README.
+> - Le suivi de progression est enregistré dans votre navigateur seulement, avec export, import et texte de partage intégrés.
+> - 14 badges marqués *needs verification* (à vérifier) attendent la confirmation d'une personne qui les possède.
+> - Sans lien avec TryHackMe : les noms et les illustrations des badges appartiennent à TryHackMe.
+
 ## Ce que fait le site
 
 | Fonction | Détail |
