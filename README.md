@@ -47,6 +47,15 @@ This project is the lookup table TryHackMe does not provide: a static, searchabl
 | **Status** | Live, community-maintained. v2 (October 2026): full catalogue, official descriptions and artwork. 14 badges flagged *needs verification* are awaiting confirmation from a holder. |
 | **Licence** | MIT for the code and data. Badge artwork remains the property of TryHackMe. |
 
+> [!NOTE]
+> **Key points**
+>
+> - A static site with no backend: it maps all 138 TryHackMe badges to the room, module, path or feature that awards them.
+> - Every badge lives in one file, `data/badges.js`; `scripts/build.py` regenerates `BADGES.md`, `sitemap.xml` and the README badge table from it.
+> - The progress tracker stores progress in your browser only, with export, import and share text built in.
+> - 14 badges flagged *needs verification* are awaiting confirmation from a holder.
+> - Not affiliated with TryHackMe: badge names and artwork belong to TryHackMe.
+
 ## What the site does
 
 | Feature | Detail |
