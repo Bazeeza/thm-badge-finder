@@ -51,6 +51,17 @@ Indiquez les étapes pour reproduire le problème et ce qu'un attaquant y gagner
 une réponse sous 7 jours. Les signalements valides sont crédités dans le journal des
 modifications si vous le souhaitez. Il n'y a pas de programme de récompense (*bug bounty*).
 
+```mermaid
+flowchart LR
+    V["Vulnérabilité trouvée"] -.->|"jamais"| PUB["Issue publique"]
+    V --> ADV["Avis de sécurité privé<br/>sur GitHub"]
+    V --> MAIL["Courriel"]
+    ADV --> REP["Étapes pour reproduire<br/>et gain pour un attaquant"]
+    MAIL --> REP
+    REP --> ANS["Réponse sous 7 jours"]
+    ANS --> CRED["Signalement valide crédité<br/>dans le journal si souhaité"]
+```
+
 ## Règles pour les tests
 
 Bienvenu :
