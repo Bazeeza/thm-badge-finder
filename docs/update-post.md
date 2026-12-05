@@ -49,4 +49,4 @@ https://bazeeza.github.io/thm-badge-finder/
 
 ## Changelog summary (for the GitHub release notes)
 
-Paste the "2026.10.2" section of CHANGELOG.md.
+Paste the "2026.10.2" section of [CHANGELOG.md](../CHANGELOG.md).
