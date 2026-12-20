@@ -38,6 +38,8 @@ Yes, this project is built for a community of hackers. It is meant to hold up.
 - GitHub Actions: pinned to full commit SHAs, read-only token, no secrets,
   `pull_request` (never `pull_request_target`), time limits on every job.
 - Secret scanning with push protection, Dependabot alerts and updates.
+- A personal data check on every push and pull request: no e-mail address other
+  than the public contact below, no mesh VPN address, in any tracked file.
 
 ## Reporting a vulnerability
 

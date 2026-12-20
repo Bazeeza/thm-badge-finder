@@ -159,6 +159,8 @@ thm-badge-finder/
 ├── .github/
 │   ├── workflows/validate.yml     validation + attack tests on every push and pull request
 │   ├── workflows/links.yml        weekly dead-link check (scripts/check_links.py)
+│   ├── workflows/language-pairs.yml  English and French twins, language buttons, relative links
+│   ├── workflows/personal-data.yml   no personal e-mail address, no mesh VPN address
 │   ├── ISSUE_TEMPLATE/badge-fix.yml  structured "fix a badge" form
 │   ├── ISSUE_TEMPLATE/config.yml  no blank issues, private security link
 │   └── dependabot.yml             weekly updates for the pinned Actions
