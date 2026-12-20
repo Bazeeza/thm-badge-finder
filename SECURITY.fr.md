@@ -38,6 +38,9 @@ Oui, ce projet est fait pour une communauté de hackers. Il est conçu pour teni
 - GitHub Actions : épinglées sur des SHA de commit complets, jeton en lecture seule, aucun secret,
   `pull_request` (jamais `pull_request_target`), limite de temps sur chaque job.
 - Détection de secrets avec protection au push, alertes et mises à jour Dependabot.
+- Un contrôle des données personnelles à chaque push et à chaque pull request : aucune adresse
+  courriel autre que le contact public ci-dessous, aucune adresse de VPN maillé, dans aucun
+  fichier suivi.
 
 ## Signaler une vulnérabilité
 
